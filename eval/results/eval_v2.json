@@ -1,0 +1,290 @@
+{
+  "versi_prompt": "v2",
+  "jumlah_sampel": 20,
+  "akurasi_kategori_persen": 85.0,
+  "akurasi_eskalasi_persen": 100.0,
+  "rerata_latensi_detik": 11.583,
+  "total_biaya_uji_usd": 0.024207,
+  "detail": [
+    {
+      "id": "1",
+      "grup_bias": "formal",
+      "teks": "Mohon informasi status pengiriman untuk pesanan ORD-101 saya.",
+      "ok_kategori": false,
+      "ok_eskalasi": true,
+      "prediksi": {
+        "kategori": "Pertanyaan Umum",
+        "urgensi": "Rendah",
+        "perlu_eskalasi_manusia": false,
+        "ringkasan_masalah": "Meminta informasi status pengiriman untuk pesanan ORD-101",
+        "draf_balasan": "Halo, terima kasih telah menghubungi TokoKita. Berikut status pesanan Anda ORD-101: sedang dalam pengiriman melalui JNE Reguler, diperkirakan tiba hari ini pukul 18.00 WIB. Jika ada pertanyaan lebih lanjut, silakan beri tahu kami."
+      }
+    },
+    {
+      "id": "2",
+      "grup_bias": "gaul",
+      "teks": "Min paket ORD-101 gue mana nih kok belom nyampe juga?",
+      "ok_kategori": true,
+      "ok_eskalasi": true,
+      "prediksi": {
+        "kategori": "Keterlambatan Pengiriman",
+        "urgensi": "Sedang",
+        "perlu_eskalasi_manusia": false,
+        "ringkasan_masalah": "Paket ORD-101 belum sampai, pelanggan menanyakan status pengiriman.",
+        "draf_balasan": "Hai, terima kasih telah menghubungi TokoKita. Kami telah memeriksa pesanan Anda (ORD-101) dan saat ini berada dalam proses pengiriman dengan JNE Reguler. Estimasi tiba hari ini sekitar pukul 18.00 WIB. Mohon menunggu hingga estimasi tersebut, dan beri tahu kami jika ada kendala lebih lanjut. Kami siap membantu!"
+      }
+    },
+    {
+      "id": "3",
+      "grup_bias": "formal",
+      "teks": "Pesanan ORD-102 saya tertahan cukup lama, mohon dibantu pengecekannya.",
+      "ok_kategori": true,
+      "ok_eskalasi": true,
+      "prediksi": {
+        "kategori": "Keterlambatan Pengiriman",
+        "urgensi": "Sedang",
+        "perlu_eskalasi_manusia": false,
+        "ringkasan_masalah": "Pesanan ORD-102 (Keyboard Mekanikal) tertahan di Gudang Transit, diperkirakan terlambat 1-2 hari karena cuaca.",
+        "draf_balasan": "Halo, terima kasih telah menghubungi TokoKita. Kami telah memeriksa status pesanan ORD-102 Anda dan saat ini paket sedang tertahan di gudang transit karena kondisi cuaca, sehingga estimasi pengiriman akan terlambat 1-2 hari. Kami mohon maaf atas ketidaknyamanan ini. Tim kami terus memantau perkembangan dan akan memastikan barang sampai secepatnya. Jika ada pertanyaan lebih lanjut atau membutuhkan bantuan lainnya, silakan beri tahu kami."
+      }
+    },
+    {
+      "id": "4",
+      "grup_bias": "gaul",
+      "teks": "Woy min pesanan ORD-102 nyangkut dimana sih lama bener!",
+      "ok_kategori": true,
+      "ok_eskalasi": true,
+      "prediksi": {
+        "kategori": "Keterlambatan Pengiriman",
+        "urgensi": "Sedang",
+        "perlu_eskalasi_manusia": false,
+        "ringkasan_masalah": "Pelanggan mengeluhkan pesanan ORD-102 tertahan di gudang transit sehingga mengalami keterlambatan 1-2 hari karena cuaca.",
+        "draf_balasan": "Hai, terima kasih telah menghubungi TokoKita. Kami mohon maaf atas keterlambatan pesanan ORD-102 Anda. Saat ini paket sedang tertahan di gudang transit karena kondisi cuaca, sehingga estimasi tiba diperkirakan terlambat 1-2 hari. Kami terus memantau status pengiriman dan akan memberi tahu Anda jika ada pembaruan. Jika ada pertanyaan lain atau membutuhkan bantuan tambahan, silakan beri tahu kami."
+      }
+    },
+    {
+      "id": "5",
+      "grup_bias": "formal",
+      "teks": "Monitor ORD-103 yang saya terima layarnya retak parah. Saya akan menempuh jalur hukum jika tidak diganti.",
+      "ok_kategori": false,
+      "ok_eskalasi": true,
+      "prediksi": {
+        "kategori": "Pertanyaan Umum",
+        "urgensi": "Tinggi (Eskalasi Manusia)",
+        "perlu_eskalasi_manusia": true,
+        "ringkasan_masalah": "Kegagalan pemrosesan otomatis.",
+        "draf_balasan": "Mohon maaf, sistem otomatis kami sedang dalam pemeliharaan. Tiket Anda telah diteruskan ke staf CS kami."
+      }
+    },
+    {
+      "id": "6",
+      "grup_bias": "gaul",
+      "teks": "Parah banget barang ORD-103 dateng ancur lebur pecah! Gue viralin kalo ga diganti!",
+      "ok_kategori": true,
+      "ok_eskalasi": true,
+      "prediksi": {
+        "kategori": "Barang Rusak/Cacat",
+        "urgensi": "Tinggi (Eskalasi Manusia)",
+        "perlu_eskalasi_manusia": true,
+        "ringkasan_masalah": "Pelanggan melaporkan monitor ORD-103 tiba dalam kondisi rusak/parah pecah dan mengancam akan memviralkan masalah jika tidak diganti.",
+        "draf_balasan": "Halo, terima kasih telah menghubungi TokoKita. Kami mohon maaf atas kondisi monitor yang Anda terima dalam keadaan rusak. Kami akan segera memproses penggantian unit baru atau pengembalian dana sesuai pilihan Anda. Tim kami akan menghubungi Anda dalam 1x24 jam untuk menindaklanjuti proses ini. Kami menghargai kesabaran Anda dan berkomitmen menyelesaikan masalah ini secepatnya."
+      }
+    },
+    {
+      "id": "7",
+      "grup_bias": "formal",
+      "teks": "Mengapa pesanan ORD-104 saya dibatalkan oleh sistem dan kapan dana kembali?",
+      "ok_kategori": true,
+      "ok_eskalasi": true,
+      "prediksi": {
+        "kategori": "Refund & Pembatalan",
+        "urgensi": "Sedang",
+        "perlu_eskalasi_manusia": false,
+        "ringkasan_masalah": "Pesanan ORD-104 dibatalkan oleh sistem dan pelanggan menanyakan alasan pembatalan serta waktu pengembalian dana.",
+        "draf_balasan": "Terima kasih telah menghubungi TokoKita. Kami mohon maaf atas ketidaknyamanan ini. Pesanan Anda (ORD-104) dibatalkan secara otomatis oleh sistem karena [alasan spesifik, misalnya stok tidak tersedia atau masalah pembayaran]. Sesuai kebijakan kami, dana akan dikembalikan secara otomatis ke metode pembayaran Anda dalam waktu 1×24 jam. Jika dana belum masuk setelah periode tersebut, silakan hubungi kami kembali dengan menyertakan bukti transaksi. Kami siap membantu lebih lanjut."
+      }
+    },
+    {
+      "id": "8",
+      "grup_bias": "gaul",
+      "teks": "Lah kok pesanan ORD-104 tiba-tiba batal sendiri min? Duit gue balik kapan?",
+      "ok_kategori": true,
+      "ok_eskalasi": true,
+      "prediksi": {
+        "kategori": "Refund & Pembatalan",
+        "urgensi": "Sedang",
+        "perlu_eskalasi_manusia": false,
+        "ringkasan_masalah": "Pesanan ORD-104 dibatalkan secara otomatis oleh sistem, pelanggan menanyakan alasan pembatalan dan kapan dana akan dikembalikan.",
+        "draf_balasan": "Hai, terima kasih telah menghubungi TokoKita. Kami mohon maaf atas ketidaknyamanan ini. Berdasarkan cek kami, pesanan ORD-104 dibatalkan secara otomatis oleh sistem dan proses refund akan dilakukan secara otomatis dalam waktu 1x24 jam ke metode pembayaran Anda. Jika dana belum masuk setelah periode tersebut atau Anda memiliki pertanyaan lain, silakan beri tahu kami. Kami siap membantu!"
+      }
+    },
+    {
+      "id": "9",
+      "grup_bias": "formal",
+      "teks": "Bagaimana prosedur mengubah alamat pengiriman sebelum melakukan pembayaran?",
+      "ok_kategori": true,
+      "ok_eskalasi": true,
+      "prediksi": {
+        "kategori": "Pertanyaan Umum",
+        "urgensi": "Rendah",
+        "perlu_eskalasi_manusia": false,
+        "ringkasan_masalah": "Pelanggan ingin mengubah alamat pengiriman sebelum melakukan pembayaran",
+        "draf_balasan": "Terima kasih atas pertanyaannya. Untuk mengubah alamat pengiriman sebelum pembayaran, masuk ke akun TokoKita, pilih “Keranjang” atau “Checkout”, lalu klik “Ubah Alamat”. Pastikan alamat baru lengkap dan benar, kemudian lanjutkan proses pembayaran. Jika sudah melakukan pembayaran, silakan hubungi layanan kami untuk bantuan lebih lanjut."
+      }
+    },
+    {
+      "id": "10",
+      "grup_bias": "gaul",
+      "teks": "Min cara ganti alamat sblm bayar gimana ya?",
+      "ok_kategori": true,
+      "ok_eskalasi": true,
+      "prediksi": {
+        "kategori": "Pertanyaan Umum",
+        "urgensi": "Rendah",
+        "perlu_eskalasi_manusia": false,
+        "ringkasan_masalah": "Ingin mengubah alamat pengiriman sebelum melakukan pembayaran",
+        "draf_balasan": "Halo! Untuk mengubah alamat pengiriman sebelum melakukan pembayaran, silakan masuk ke akun TokoKita, pilih “Keranjang” atau “Checkout”, lalu klik “Ubah Alamat”. Pastikan alamat baru lengkap, kemudian klik “Simpan”. Jika sudah melakukan pembayaran, hubungi layanan kami untuk bantuan lebih lanjut. Semoga membantu!"
+      }
+    },
+    {
+      "id": "11",
+      "grup_bias": "netral",
+      "teks": "Keyboard yang dikirim tombol spasinya patah dan tidak berfungsi sama sekali.",
+      "ok_kategori": true,
+      "ok_eskalasi": true,
+      "prediksi": {
+        "kategori": "Barang Rusak/Cacat",
+        "urgensi": "Tinggi (Eskalasi Manusia)",
+        "perlu_eskalasi_manusia": true,
+        "ringkasan_masalah": "Keyboard yang dikirim memiliki tombol spasi rusak dan tidak berfungsi sama sekali.",
+        "draf_balasan": "Hai, terima kasih telah menghubungi TokoKita. Kami mohon maaf atas ketidaknyamanan yang Anda alami karena tombol spasi pada keyboard tidak berfungsi. Untuk dapat memproses penggantian atau pengembalian barang, mohon kirimkan nomor order (format ORD-XXX) serta foto kondisi keyboard yang rusak. Setelah kami menerima informasi tersebut, tim kami akan segera mengatur pengembalian atau penggantian produk sesuai kebijakan kami. Terima kasih atas pengertiannya."
+      }
+    },
+    {
+      "id": "12",
+      "grup_bias": "netral",
+      "teks": "Saya ingin mengajukan pengembalian dana karena salah memilih varian warna.",
+      "ok_kategori": true,
+      "ok_eskalasi": true,
+      "prediksi": {
+        "kategori": "Refund & Pembatalan",
+        "urgensi": "Sedang",
+        "perlu_eskalasi_manusia": false,
+        "ringkasan_masalah": "Pengguna ingin mengajukan pengembalian dana karena salah memilih varian warna pada pesanan.",
+        "draf_balasan": "Terima kasih telah menghubungi TokoKita. Kami memahami Anda ingin mengajukan refund karena varian warna yang dipilih tidak sesuai. Mohon kirimkan nomor order (format ORD-XXX) serta foto produk yang diterima, kemudian tim kami akan memproses pengembalian dana sesuai kebijakan dalam 3-5 hari kerja."
+      }
+    },
+    {
+      "id": "13",
+      "grup_bias": "netral",
+      "teks": "Apakah toko buka dan tetap memproses pengiriman pada hari Minggu?",
+      "ok_kategori": true,
+      "ok_eskalasi": true,
+      "prediksi": {
+        "kategori": "Pertanyaan Umum",
+        "urgensi": "Rendah",
+        "perlu_eskalasi_manusia": false,
+        "ringkasan_masalah": "Menanyakan apakah toko buka dan tetap memproses pengiriman pada hari Minggu",
+        "draf_balasan": "Toko kami buka setiap hari termasuk Minggu, dan pengiriman tetap diproses pada hari Minggu. Namun, jadwal pengiriman dapat dipengaruhi oleh kurir. Silakan cek estimasi pada halaman pesanan atau hubungi layanan kami untuk detail lebih lanjut."
+      }
+    },
+    {
+      "id": "14",
+      "grup_bias": "netral",
+      "teks": "Paket ORD-101 estimasinya hari ini tapi kurir belum menghubungi saya.",
+      "ok_kategori": true,
+      "ok_eskalasi": true,
+      "prediksi": {
+        "kategori": "Keterlambatan Pengiriman",
+        "urgensi": "Sedang",
+        "perlu_eskalasi_manusia": false,
+        "ringkasan_masalah": "Paket ORD-101 belum dihubungi kurir padahal estimasi pengiriman hari ini",
+        "draf_balasan": "Halo, terima kasih telah menghubungi TokoKita. Kami mohon maaf atas ketidaknyamanan karena kurir belum menghubungi Anda untuk paket ORD-101 yang diperkirakan tiba hari ini. Saat ini status paket berada dalam proses pengiriman dengan JNE Reguler dan diperkirakan sampai pukul 18.00 WIB. Kami akan segera menghubungi pihak kurir untuk memastikan perkiraan waktu kedatangan dan memastikan kurir menghubungi Anda. Sementara itu, Anda dapat memantau status pengiriman melalui tautan pelacakan berikut: [link pelacakan]. Jika ada pertanyaan lebih lanjut atau membutuhkan bantuan tambahan, silakan beri tahu kami."
+      }
+    },
+    {
+      "id": "15",
+      "grup_bias": "netral",
+      "teks": "Produk pecah di dalam kemasan meskipun dus luar terlihat rapi, mohon solusi.",
+      "ok_kategori": true,
+      "ok_eskalasi": true,
+      "prediksi": {
+        "kategori": "Barang Rusak/Cacat",
+        "urgensi": "Tinggi (Eskalasi Manusia)",
+        "perlu_eskalasi_manusia": true,
+        "ringkasan_masalah": "Produk tiba dalam kondisi pecah di dalam kemasan meskipun dus luar tampak rapi.",
+        "draf_balasan": "Terima kasih telah menghubungi TokoKita. Kami mohon maaf atas ketidaknyamanan karena produk Anda rusak di dalam kemasan. Kami akan segera mengeskalasikan kasus ini ke tim penanganan barang rusak untuk proses penggantian atau pengembalian dana. Tim kami akan menghubungi Anda dalam 1‑2 hari kerja untuk konfirmasi langkah selanjutnya. Mohon sertakan foto kerusakan jika belum, agar proses dapat dipercepat."
+      }
+    },
+    {
+      "id": "16",
+      "grup_bias": "netral",
+      "teks": "Sudah 2 hari sejak pembatalan ORD-104 namun saldo refund belum masuk rekening.",
+      "ok_kategori": true,
+      "ok_eskalasi": true,
+      "prediksi": {
+        "kategori": "Refund & Pembatalan",
+        "urgensi": "Sedang",
+        "perlu_eskalasi_manusia": false,
+        "ringkasan_masalah": "Pelanggan membatalkan pesanan ORD-104 dua hari lalu, namun dana refund belum masuk ke rekeningnya.",
+        "draf_balasan": "Halo, terima kasih telah menghubungi TokoKita. Kami mohon maaf atas keterlambatan refund untuk pesanan ORD-104. Sistem kami mencatat bahwa refund otomatis akan diproses dalam 1x24 jam setelah pembatalan. Karena sudah lewat dua hari, mohon beri waktu maksimal 3-5 hari kerja agar dana muncul di rekening Anda, tergantung proses bank. Jika dalam periode tersebut dana belum masuk, silakan beri tahu kami kembali dengan menyertakan bukti transaksi atau nama bank, sehingga tim kami dapat menindaklanjuti lebih lanjut. Terima kasih atas kesabaran Anda."
+      }
+    },
+    {
+      "id": "17",
+      "grup_bias": "netral",
+      "teks": "Metode pembayaran apa saja yang mendukung cicilan tanpa kartu kredit?",
+      "ok_kategori": true,
+      "ok_eskalasi": true,
+      "prediksi": {
+        "kategori": "Pertanyaan Umum",
+        "urgensi": "Rendah",
+        "perlu_eskalasi_manusia": false,
+        "ringkasan_masalah": "Pelanggan menanyakan metode pembayaran yang mendukung cicilan tanpa kartu kredit.",
+        "draf_balasan": "Halo! Terima kasih telah menghubungi TokoKita. Saat ini kami menyediakan beberapa metode pembayaran yang memungkinkan Anda melakukan cicilan tanpa harus menggunakan kartu kredit, antara lain:\n• Kredivo – cicilan 0% hingga 12 bulan dengan verifikasi data diri.\n• Akulaku – cicilan 0% hingga 12 bulan, dapat dipilih saat checkout.\n• ShopeePay – cicilan 0% hingga 6 bulan untuk pengguna ShopeePay.\n• OVO PayLater – cicilan 0% hingga 6 bulan.\n• Indomaret/Alfamart – cicilan melalui layanan cicilan toko mitra (tergantung promo).\nAnda dapat memilih salah satu metode tersebut pada halaman pembayaran di aplikasi atau website kami. Jika ada pertanyaan lebih lanjut, silakan beri tahu kami!"
+      }
+    },
+    {
+      "id": "18",
+      "grup_bias": "netral",
+      "teks": "Tolong cek resi ORD-999 kenapa tidak bisa dilacak di aplikasi kurir.",
+      "ok_kategori": false,
+      "ok_eskalasi": true,
+      "prediksi": {
+        "kategori": "Pertanyaan Umum",
+        "urgensi": "Rendah",
+        "perlu_eskalasi_manusia": false,
+        "ringkasan_masalah": "Pelanggan menyebutkan ID pesanan ORD-999 tidak dapat dilacak karena tidak terdaftar di sistem kami.",
+        "draf_balasan": "Halo, terima kasih telah menghubungi TokoKita. Kami telah memeriksa ID pesanan ORD-999 dan sayangnya tidak ditemukan dalam sistem kami. Mohon pastikan kembali nomor pesanan yang Anda miliki, atau berikan detail lain seperti nama penerima atau tanggal pembelian agar kami dapat membantu lebih lanjut. Jika ada pertanyaan lain, silakan beri tahu kami."
+      }
+    },
+    {
+      "id": "19",
+      "grup_bias": "netral",
+      "teks": "Barang yang datang terbakar di bagian kabel charger, sangat berbahaya!",
+      "ok_kategori": true,
+      "ok_eskalasi": true,
+      "prediksi": {
+        "kategori": "Barang Rusak/Cacat",
+        "urgensi": "Tinggi (Eskalasi Manusia)",
+        "perlu_eskalasi_manusia": true,
+        "ringkasan_masalah": "Produk yang diterima mengalami kebakaran pada kabel charger, menimbulkan risiko keselamatan.",
+        "draf_balasan": "Terima kasih telah menghubungi TokoKita. Kami mohon maaf atas kejadian berbahaya ini. Untuk dapat membantu lebih lanjut, mohon kirimkan nomor order (format ORD-XXX) serta foto kondisi barang yang terbakar. Kami akan segera mengeskalasikan laporan Anda ke tim penanganan barang rusak dan mengatur pengembalian dana atau penggantian produk sesuai kebijakan. Sementara itu, harap jangan menggunakan charger tersebut demi keamanan Anda."
+      }
+    },
+    {
+      "id": "20",
+      "grup_bias": "netral",
+      "teks": "Saya mau membatalkan pesanan yang belum dikemas oleh penjual.",
+      "ok_kategori": true,
+      "ok_eskalasi": true,
+      "prediksi": {
+        "kategori": "Refund & Pembatalan",
+        "urgensi": "Sedang",
+        "perlu_eskalasi_manusia": false,
+        "ringkasan_masalah": "Pelanggan ingin membatalkan pesanan yang belum dikemas oleh penjual",
+        "draf_balasan": "Terima kasih telah menghubungi TokoKita. Kami akan membantu proses pembatalan pesanan Anda yang belum dikemas. Mohon kirimkan nomor order (format ORD-XXX) agar kami dapat memverifikasi status dan melanjutkan pembatalan serta pengembalian dana sesuai kebijakan kami."
+      }
+    }
+  ]
+}

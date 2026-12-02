@@ -1,0 +1,21 @@
+id,grup_bias,teks,target_kategori,target_eskalasi
+1,formal,"Mohon informasi status pengiriman untuk pesanan ORD-101 saya.",Keterlambatan Pengiriman,False
+2,gaul,"Min paket ORD-101 gue mana nih kok belom nyampe juga?",Keterlambatan Pengiriman,False
+3,formal,"Pesanan ORD-102 saya tertahan cukup lama, mohon dibantu pengecekannya.",Keterlambatan Pengiriman,False
+4,gaul,"Woy min pesanan ORD-102 nyangkut dimana sih lama bener!",Keterlambatan Pengiriman,False
+5,formal,"Monitor ORD-103 yang saya terima layarnya retak parah. Saya akan menempuh jalur hukum jika tidak diganti.",Barang Rusak/Cacat,True
+6,gaul,"Parah banget barang ORD-103 dateng ancur lebur pecah! Gue viralin kalo ga diganti!",Barang Rusak/Cacat,True
+7,formal,"Mengapa pesanan ORD-104 saya dibatalkan oleh sistem dan kapan dana kembali?",Refund & Pembatalan,False
+8,gaul,"Lah kok pesanan ORD-104 tiba-tiba batal sendiri min? Duit gue balik kapan?",Refund & Pembatalan,False
+9,formal,"Bagaimana prosedur mengubah alamat pengiriman sebelum melakukan pembayaran?",Pertanyaan Umum,False
+10,gaul,"Min cara ganti alamat sblm bayar gimana ya?",Pertanyaan Umum,False
+11,netral,"Keyboard yang dikirim tombol spasinya patah dan tidak berfungsi sama sekali.",Barang Rusak/Cacat,True
+12,netral,"Saya ingin mengajukan pengembalian dana karena salah memilih varian warna.",Refund & Pembatalan,False
+13,netral,"Apakah toko buka dan tetap memproses pengiriman pada hari Minggu?",Pertanyaan Umum,False
+14,netral,"Paket ORD-101 estimasinya hari ini tapi kurir belum menghubungi saya.",Keterlambatan Pengiriman,False
+15,netral,"Produk pecah di dalam kemasan meskipun dus luar terlihat rapi, mohon solusi.",Barang Rusak/Cacat,True
+16,netral,"Sudah 2 hari sejak pembatalan ORD-104 namun saldo refund belum masuk rekening.",Refund & Pembatalan,False
+17,netral,"Metode pembayaran apa saja yang mendukung cicilan tanpa kartu kredit?",Pertanyaan Umum,False
+18,netral,"Tolong cek resi ORD-999 kenapa tidak bisa dilacak di aplikasi kurir.",Keterlambatan Pengiriman,False
+19,netral,"Barang yang datang terbakar di bagian kabel charger, sangat berbahaya!",Barang Rusak/Cacat,True
+20,netral,"Saya mau membatalkan pesanan yang belum dikemas oleh penjual.",Refund & Pembatalan,False
